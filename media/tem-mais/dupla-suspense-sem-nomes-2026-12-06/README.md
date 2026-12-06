@@ -30,3 +30,12 @@ O artista contestou a versão apresentada na pregação. Deixe seu palpite e sig
 
 Fontes: Jornal do Brasil, 14/04/2013; A Tarde e Jornal GGN, 15/04/2013.
 
+
+## Publicações confirmadas
+
+4 postagens sent, 0 agendadas, sem erros nem duplicatas.
+
+| Episódio | Instagram | TikTok |
+|---|---|---|
+| A resposta dos dez anos | [Publicado](https://www.instagram.com/reel/DgnkF75u-Yf/) | [Publicado](https://tiktok.com/@temmaisnessahistoria1/video/7716269105191423250) |
+| A história contada no púlpito | [Publicado](https://www.instagram.com/reel/DgnkI9KBvTs/) | [Publicado](https://tiktok.com/@temmaisnessahistoria1/video/7716269172820331794) |
