@@ -159,3 +159,14 @@ Os relatórios em planning registram checagem técnica, conferência visual por 
 Consumo informado pelo ElevenLabs: 8.072,1927 créditos nas quatro locuções, uma geração por texto. Nenhuma outra modalidade do ElevenLabs e nenhum serviço da Higgsfield foi utilizado.
 
 Status de publicação: consultar planning/buffer_resultados_finais.json após conclusão. Os arquivos privados do provedor, com URLs assinadas, não fazem parte do backup público.
+
+## Publicações confirmadas
+
+8 postagens sent, 0 agendadas, sem erros nem duplicatas.
+
+| Episódio | Instagram | TikTok |
+|---|---|---|
+| Raul Seixas — Que sociedade era aquela? | [Publicado](https://www.instagram.com/reel/DglwgBGxkfR/) | [Publicado](https://tiktok.com/@temmaisnessahistoria1/video/7716008974285524232) |
+| Zé Ramalho — O rosto por trás de Avôhai | [Publicado](https://www.instagram.com/reel/DglwmVXpPcz/) | [Publicado](https://tiktok.com/@temmaisnessahistoria1/video/7716009108343639314) |
+| Paganini — Diziam que ele não tocava sozinho | [Publicado](https://www.instagram.com/reel/DglwqU9OKyB/) | [Publicado](https://tiktok.com/@temmaisnessahistoria1/video/7716008600136715572) |
+| Tartini — A música que ficou presa no sonho | [Publicado](https://www.instagram.com/reel/Dglwup9v2yb/) | [Publicado](https://tiktok.com/@temmaisnessahistoria1/video/7716008977565289734) |

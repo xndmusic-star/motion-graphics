@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-06",
+  "confirmed_at": "2026-12-06T02:21:02.693888+00:00",
+  "organization": "My organization",
+  "provider": "Buffer",
+  "confirmed_sent": 8,
+  "confirmed_scheduled": 0,
+  "duplicates": 0,
+  "errors": 0,
+  "posts": [
+    {
+      "episode": "01",
+      "platform": "instagram",
+      "id": "6b14c520917a597feb7c6b99",
+      "status": "sent",
+      "error": null,
+      "url": "https://www.instagram.com/reel/DglwgBGxkfR/",
+      "sent_at": "2026-12-06T02:17:55.867Z",
+      "due_at": "2026-12-06T02:14:56.821Z",
+      "channel_id": "6afbe231ece6dfde5ff1ba6d"
+    },
+    {
+      "episode": "01",
+      "platform": "tiktok",
+      "id": "6b14c542b4760ec00e386b1b",
+      "status": "sent",
+      "error": null,
+      "url": "https://tiktok.com/@temmaisnessahistoria1/video/7716008974285524232",
+      "sent_at": "2026-12-06T02:17:14.377Z",
+      "due_at": "2026-12-06T02:15:30.426Z",
+      "channel_id": "6afb9284ece6dfde5fed7b10"
+    },
+    {
+      "episode": "02",
+      "platform": "instagram",
+      "id": "6b14c553917a597feb7c891e",
+      "status": "sent",
+      "error": null,
+      "url": "https://www.instagram.com/reel/DglwmVXpPcz/",
+      "sent_at": "2026-12-06T02:18:48.371Z",
+      "due_at": "2026-12-06T02:15:47.215Z",
+      "channel_id": "6afbe231ece6dfde5ff1ba6d"
+    },
+    {
+      "episode": "02",
+      "platform": "tiktok",
+      "id": "6b14c5641c202fc1dc45a6f9",
+      "status": "sent",
+      "error": null,
+      "url": "https://tiktok.com/@temmaisnessahistoria1/video/7716009108343639314",
+      "sent_at": "2026-12-06T02:17:48.123Z",
+      "due_at": "2026-12-06T02:16:04.194Z",
+      "channel_id": "6afb9284ece6dfde5fed7b10"
+    },
+    {
+      "episode": "03",
+      "platform": "instagram",
+      "id": "6b14c5756f7991d6c503e8e2",
+      "status": "sent",
+      "error": null,
+      "url": "https://www.instagram.com/reel/DglwqU9OKyB/",
+      "sent_at": "2026-12-06T02:19:20.862Z",
+      "due_at": "2026-12-06T02:16:21.589Z",
+      "channel_id": "6afbe231ece6dfde5ff1ba6d"
+    },
+    {
+      "episode": "03",
+      "platform": "tiktok",
+      "id": "6b14c5868f3fff7d72ae23d6",
+      "status": "sent",
+      "error": null,
+      "url": "https://tiktok.com/@temmaisnessahistoria1/video/7716008600136715572",
+      "sent_at": "2026-12-06T02:18:22.267Z",
+      "due_at": "2026-12-06T02:16:38.487Z",
+      "channel_id": "6afb9284ece6dfde5fed7b10"
+    },
+    {
+      "episode": "04",
+      "platform": "instagram",
+      "id": "6b14c598917a597feb7c993e",
+      "status": "sent",
+      "error": null,
+      "url": "https://www.instagram.com/reel/Dglwup9v2yb/",
+      "sent_at": "2026-12-06T02:19:54.546Z",
+      "due_at": "2026-12-06T02:16:56.360Z",
+      "channel_id": "6afbe231ece6dfde5ff1ba6d"
+    },
+    {
+      "episode": "04",
+      "platform": "tiktok",
+      "id": "6b14c5aa917a597feb7ca15a",
+      "status": "sent",
+      "error": null,
+      "url": "https://tiktok.com/@temmaisnessahistoria1/video/7716008977565289734",
+      "sent_at": "2026-12-06T02:18:58.798Z",
+      "due_at": "2026-12-06T02:17:14.934Z",
+      "channel_id": "6afb9284ece6dfde5fed7b10"
+    }
+  ]
+}
