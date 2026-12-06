@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "confirmed_at": "2026-12-06T18:47:37.401751+00:00",
+  "provider": "Buffer",
+  "confirmed_sent": 2,
+  "confirmed_scheduled": 0,
+  "duplicates": 0,
+  "errors": 0,
+  "identity_revealed": false,
+  "posts": [
+    {
+      "platform": "instagram",
+      "id": "6b15ad1d1c3199c0f2c0c9eb",
+      "status": "sent",
+      "url": "https://www.instagram.com/reel/DgnhxoLB5rb/",
+      "sent_at": "2026-12-06T18:45:45.431Z",
+      "due_at": "2026-12-06T18:44:45.248Z",
+      "channel_id": "6afbe231ece6dfde5ff1ba6d",
+      "error": null
+    },
+    {
+      "platform": "tiktok",
+      "id": "6b15ad2f0b3f568c37ce284b",
+      "status": "sent",
+      "url": "https://tiktok.com/@temmaisnessahistoria1/video/7716263974211194132",
+      "sent_at": "2026-12-06T18:46:47.415Z",
+      "due_at": "2026-12-06T18:45:03.975Z",
+      "channel_id": "6afb9284ece6dfde5fed7b10",
+      "error": null
+    }
+  ]
+}
