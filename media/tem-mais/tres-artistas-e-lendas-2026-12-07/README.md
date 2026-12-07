@@ -8,3 +8,14 @@ Episódios verticais 1080×1920, 30 fps, H.264/AAC. Identidades preservadas na n
 
 Imagens recriadas com personagens originais. Histórias baseadas em entrevistas, reportagens e registros biográficos; nenhuma causa sobrenatural de morte é afirmada.
 Voz e trilha finalizadas no mestre. Marca @temmaisnessahistoria. Arquivos próprios preparados para publicação via Buffer.
+
+## Publicação confirmada
+
+Seis postagens com status sent, erro nulo e sem duplicatas em 07/12/2026. Não recriar os posts.
+
+- O terror era o espetáculo / instagram: https://www.instagram.com/reel/DgomFCLh89A/
+- O terror era o espetáculo / tiktok: https://tiktok.com/@temmaisnessahistoria1/video/7716417849010523413
+- A carta que atravessou o palco / instagram: https://www.instagram.com/reel/DgomPKXKxyk/
+- A carta que atravessou o palco / tiktok: https://tiktok.com/@temmaisnessahistoria1/video/7716417981722430726
+- O genro do diabo / instagram: https://www.instagram.com/reel/DgomPE7psHb/
+- O genro do diabo / tiktok: https://tiktok.com/@temmaisnessahistoria1/video/7716418118230330642
